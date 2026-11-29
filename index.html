@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Launchpad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Career<span>Launchpad</span></h2>
+
+        <nav>
+            <a href="#dashboard" class="active">Dashboard</a>
+            <a href="#applications">My Applications</a>
+            <a href="#preparation">Interview Preparation</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Career Growth Starts Here!</p>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Welcome to Career Launchpad 👋</h1>
+                <p>Track your job search journey.</p>
+            </div>
+
+            <button id="themeBtn" class="theme-btn">
+                🌙 Dark Mode
+            </button>
+        </header>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2>Dashboard Overview</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card blue">
+                    <h3>Total Applications</h3>
+                    <p id="totalApplications">0</p>
+                </div>
+
+                <div class="stat-card orange">
+                    <h3>Interviews</h3>
+                    <p id="totalInterviews">0</p>
+                </div>
+
+                <div class="stat-card green">
+                    <h3>Selected</h3>
+                    <p id="totalSelected">0</p>
+                </div>
+
+                <div class="stat-card red">
+                    <h3>Rejected</h3>
+                    <p id="totalRejected">0</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Application Form -->
+        <section id="applications" class="panel">
+
+            <h2>Manage Job Applications</h2>
+
+            <form id="applicationForm">
+
+                <input type="hidden" id="editId">
+
+                <div class="form-grid">
+
+                    <input type="text" id="companyName"
+                        placeholder="Company Name" required>
+
+                    <input type="text" id="jobRole"
+                        placeholder="Job Role" required>
+
+                    <input type="date" id="applicationDate" required>
+
+                    <select id="applicationStatus">
+                        <option value="Applied">Applied</option>
+                        <option value="Interview">Interview</option>
+                        <option value="Selected">Selected</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Add Application
+                </button>
+
+                <button type="button" id="cancelEdit"
+                    class="cancel-btn" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Application List -->
+        <section class="panel">
+
+            <div class="list-header">
+                <h2>My Applications</h2>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search company or role...">
+
+                <select id="filterStatus">
+                    <option value="All">All Status</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Job Role</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="applicationList"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No applications found.</p>
+
+        </section>
+
+        <!-- Interview Preparation -->
+        <section id="preparation" class="panel">
+
+            <h2>Interview Preparation</h2>
+            <p>Track your learning progress.</p>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>Preparation Progress</span>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <div id="taskList" class="task-list">
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    Java Fundamentals
+                </label>
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    Object-Oriented Programming
+                </label>
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    SQL and Database
+                </label>
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    HTML and CSS
+                </label>
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    JavaScript
+                </label>
+
+                <label>
+                    <input type="checkbox" class="study-task">
+                    Aptitude and Reasoning
+                </label>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Career Launchpad © 2026 | Built with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
